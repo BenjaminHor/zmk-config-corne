@@ -82,16 +82,16 @@
             >;
         };
 
-        // Held from the gaming layer. A, S and D stay put so you can keep moving.
+        // Held from the gaming layer. The home row stays the same, apart from ESC on CTRL.
         gaming_num_layer {
             // | EXIT |  1  |  2  |  3  |  4  |  5  |
-            // | ESC  |  A  |  S  |  D  |  M  |  I  |
+            // | ESC  |  A  |  S  |  D  |  F  |  G  |
             // | SHFT |  6  |  7  |  8  |  9  |  0  |
             //                    | ALT | SPC |     |
 
             bindings = <
 &tog 4   &kp N1  &kp N2  &kp N3  &kp N4  &kp N5    &trans  &trans  &trans  &trans  &trans  &trans
-&kp ESC  &trans  &trans  &trans  &kp M   &kp I     &trans  &trans  &trans  &trans  &trans  &trans
+&kp ESC  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
 &trans   &kp N6  &kp N7  &kp N8  &kp N9  &kp N0    &trans  &trans  &trans  &trans  &trans  &trans
                          &trans  &trans  &trans    &trans  &trans  &trans
             >;
