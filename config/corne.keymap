@@ -35,7 +35,7 @@
             //                    | GUI |     | SPC |   | ENT |     | ALT |
 
             bindings = <
-&trans  &trans     &kp N1  &kp N2  &kp N3  &trans          &trans  &trans     &trans     &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &trans
+&tog 4  &trans     &kp N1  &kp N2  &kp N3  &trans          &trans  &trans     &trans     &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &trans
 &trans  &kp LC(A)  &kp N4  &kp N5  &kp N6  &trans          &trans  &kp MINUS  &kp EQUAL  &kp LBKT              &kp RBKT               &trans
 &trans  &trans     &kp N7  &kp N8  &kp N9  &kp NUMBER_0    &trans  &kp GRAVE  &kp BSLH   &kp LEFT_BRACE        &kp RIGHT_BRACE        &trans
                            &trans  &trans  &trans          &trans  &trans     &trans
@@ -63,6 +63,37 @@
 &trans  &trans        &trans        &trans        &trans        &bt BT_CLR      &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &trans        &trans        &trans        &trans        &trans          &trans  &trans  &trans  &trans  &trans  &trans
                                     &trans        &trans        &trans          &trans  &trans  &trans
+            >;
+        };
+
+        // Left-hand PC gaming. Toggle on/off: hold the inner left thumb key + top-left corner (TAB).
+        // The right half is transparent, so it still types normally when it is connected.
+        gaming_layer {
+            // | TAB  |  Q  |  W  |  E  |  R  |  T  |
+            // | CTRL |  A  |  S  |  D  |  F  |  G  |
+            // | SHFT |  Z  |  X  |  C  |  V  |  B  |
+            //                    | ALT | SPC | NUM |
+
+            bindings = <
+&kp TAB    &kp Q  &kp W  &kp E     &kp R      &kp T    &trans  &trans  &trans  &trans  &trans  &trans
+&kp LCTRL  &kp A  &kp S  &kp D     &kp F      &kp G    &trans  &trans  &trans  &trans  &trans  &trans
+&kp LSHFT  &kp Z  &kp X  &kp C     &kp V      &kp B    &trans  &trans  &trans  &trans  &trans  &trans
+                         &kp LALT  &kp SPACE  &mo 5    &trans  &trans  &trans
+            >;
+        };
+
+        // Held from the gaming layer. A, S and D stay put so you can keep moving.
+        gaming_num_layer {
+            // | EXIT |  1  |  2  |  3  |  4  |  5  |
+            // | ESC  |  A  |  S  |  D  |  M  |  I  |
+            // | SHFT |  6  |  7  |  8  |  9  |  0  |
+            //                    | ALT | SPC |     |
+
+            bindings = <
+&tog 4   &kp N1  &kp N2  &kp N3  &kp N4  &kp N5    &trans  &trans  &trans  &trans  &trans  &trans
+&kp ESC  &trans  &trans  &trans  &kp M   &kp I     &trans  &trans  &trans  &trans  &trans  &trans
+&trans   &kp N6  &kp N7  &kp N8  &kp N9  &kp N0    &trans  &trans  &trans  &trans  &trans  &trans
+                         &trans  &trans  &trans    &trans  &trans  &trans
             >;
         };
     };
